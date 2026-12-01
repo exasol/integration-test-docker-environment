@@ -22,3 +22,10 @@ Added secure ConfD RPC port exposure and disposable Basic-auth credentials for D
 ## Bugs
 
 * #557: Docker pull returns unexpected messages
+
+## Dependency Updates
+
+### `dev`
+
+* Updated dependency `exasol-toolbox:12.0.0` to `13.0.0`
+* Updated minimum required Python version to 3.11.5
