@@ -2,6 +2,8 @@
 
 ## Summary
 
+This release switches to [Trusted Publishing](https://docs.pypi.org/trusted-publishers/).
+
 Added SSH-ready Docker-DB fixture support for GitHub Actions
 Added secure ConfD RPC port exposure and disposable Basic-auth credentials for Docker-DB integration tests
 
@@ -29,3 +31,7 @@ Added secure ConfD RPC port exposure and disposable Basic-auth credentials for D
 
 * Updated dependency `exasol-toolbox:12.0.0` to `13.0.0`
 * Updated minimum required Python version to 3.11.5
+
+## Refactorings
+
+* #700: Switched to Trusted Publishing
