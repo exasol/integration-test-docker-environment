@@ -1,6 +1,7 @@
 # Changes
 
 * [unreleased](unreleased.md)
+* [6.6.1](changes_6.6.1.md)
 * [6.6.0](changes_6.6.0.md)
 * [6.5.1](changes_6.5.1.md)
 * [6.5.0](changes_6.5.0.md)
@@ -81,6 +82,7 @@ changes_0.3.0
 changes_0.2.0
 changes_0.1.0
 unreleased
+changes_6.6.1
 changes_6.6.0
 changes_6.5.1
 changes_6.5.0
