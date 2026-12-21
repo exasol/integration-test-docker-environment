@@ -46,7 +46,9 @@ dev = [
     "toml>=0.10.2",
     "nox>=2022.1.7,<2023",
     "mypy>=1.1.1,<2",
-    "pyexasol>=2.2.1, <5.0.0; python_version < '3.15'",
+    # TODO: Temporary, until pyexasol supports Python 3.15 and is released (#705).
+    # Switch back to "pyexasol>=2.2.1, <5.0.0" afterwards.
+    "pyexasol @ git+https://github.com/exasol/pyexasol.git@feature/509-add-python-3.15",
     "exasol-toolbox>=14.0.1, <15",
     "pytest-check==2.5.3",
     "pyinstaller>=6.15.0,<7",
@@ -71,8 +73,7 @@ build-backend = "poetry.core.masonry.api"
 plugins = ["luigi.mypy"]
 
 [[tool.mypy.overrides]]
-# TODO: Remove "pyexasol.*" once pyexasol supports Python 3.15 and the dev dependency marker is dropped (#705)
-module = [ "pyexasol.*", "luigi.*", "docker.*", "humanfriendly", "configobj", "toml", "netaddr", "networkx",
+module = [ "luigi.*", "docker.*", "humanfriendly", "configobj", "toml", "netaddr", "networkx",
             "fabric", "requests", "paramiko.ssh_exception", "six", "jsonpickle",
             "paramiko", "networkx.classes"]
 ignore_missing_imports = true

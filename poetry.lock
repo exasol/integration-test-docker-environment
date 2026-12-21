@@ -1374,7 +1374,6 @@ description = ""
 optional = false
 python-versions = "<4.0,>=3.10"
 groups = ["dev"]
-markers = "python_version < \"3.15\""
 files = [
     {file = "exasol_telemetry_client-0.2.1-py3-none-any.whl", hash = "sha256:ea7b36ce2313ec7143716134ef96861626e26f92f82f884bddf38db4ee2ab2ed"},
     {file = "exasol_telemetry_client-0.2.1.tar.gz", hash = "sha256:3c690658e49307c981018f3d0e5dc23de70acc93386e7fa12663875e914ac465"},
@@ -3600,13 +3599,10 @@ name = "pyexasol"
 version = "4.1.0"
 description = "Exasol python driver with extra features"
 optional = false
-python-versions = "<3.15,>=3.11"
+python-versions = ">=3.11.5,<3.16"
 groups = ["dev"]
-markers = "python_version < \"3.15\""
-files = [
-    {file = "pyexasol-4.1.0-py3-none-any.whl", hash = "sha256:e9421eb7d24a927c82430ee3b984ca3b2330a7e6bc4b9c03c94c67780af9f219"},
-    {file = "pyexasol-4.1.0.tar.gz", hash = "sha256:e0d4c0b0f30f161f93d38cefd3fff569e062add76f949a064c081addbcabe21e"},
-]
+files = []
+develop = false
 
 [package.dependencies]
 cryptography = ">=45.0.7"
@@ -3625,6 +3621,12 @@ polars = ["polars (>=1.10.0,<2.0.0)"]
 pyarrow = ["pyarrow (>=21.0.0)"]
 rapidjson = ["python-rapidjson (>=1.21.0,<2.0.0)"]
 ujson = ["ujson (>=5.10.0,<6.0.0)"]
+
+[package.source]
+type = "git"
+url = "https://github.com/exasol/pyexasol.git"
+reference = "feature/509-add-python-3.15"
+resolved_reference = "39a8514186de714ec28c651d3dc4e2f5284250f1"
 
 [[package]]
 name = "pygments"
@@ -5711,7 +5713,6 @@ description = "WebSocket client for Python with low level API options"
 optional = false
 python-versions = ">=3.9"
 groups = ["dev"]
-markers = "python_version < \"3.15\""
 files = [
     {file = "websocket_client-1.9.0-py3-none-any.whl", hash = "sha256:af248a825037ef591efbf6ed20cc5faa03d3b47b9e5a2230a529eeee1c1fc3ef"},
     {file = "websocket_client-1.9.0.tar.gz", hash = "sha256:9e813624b6eb619999a97dc7958469217c3176312b3a16a4bd1bc7e08a46ec98"},
@@ -5902,4 +5903,4 @@ files = [
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.11.5,<3.16"
-content-hash = "92c6a8a1af3c58e1c338ff3bd9a4dc04733dbb0ef9128b6ddd6d5984df8d1fdd"
+content-hash = "3dc10469c962860fcf7e9c08d44fbe2e16689e2eb4140deda6974df4f05cdc0c"
