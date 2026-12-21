@@ -134,4 +134,5 @@ PROJECT_CONFIG = Config(
     root_path=Path(__file__).parent,
     project_name="exasol_integration_test_docker_environment",
     add_to_excluded_python_paths=("resources",),
+    python_versions=("3.11", "3.12", "3.13", "3.14", "3.15"),
 )
